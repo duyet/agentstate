@@ -15,7 +15,7 @@
       "dependencies": {
         "@clerk/backend": "^3.7.0",
         "drizzle-orm": "^0.45.2",
-        "hono": "^4.12.21",
+        "hono": "^5.0.0",
         "nanoid": "^6.0.0",
         "zod": "^4.0.0",
       },
@@ -122,7 +122,7 @@
     "esbuild": "0.28.2",
     "fast-uri": "^4.0.0",
     "flatted": "^3.4.2",
-    "hono": "^4.12.21",
+    "hono": "^5.0.0",
     "ip-address": "^10.2.0",
     "path-to-regexp": "^9.0.0",
     "picomatch": "^4.0.0",
@@ -1127,7 +1127,7 @@
 
     "headers-polyfill": ["headers-polyfill@4.0.3", "", {}, "sha512-IScLbePpkvO846sIwOtOTDjutRMWdXdJmXdMvk6gCBHxFO8d+QKOQedyZSxFTTFYRSmlgSTDtXqqq4pcenBXLQ=="],
 
-    "hono": ["hono@4.12.21", "", {}, "sha512-uV63apnb0kyPtAUwoWgaGh9HyIFcv8lgmzPZSiTBQAFOFGIzka5EZ1dZocmGnn0XdX0+XTqJ6Tqv7selMuGLRQ=="],
+    "hono": ["hono@5.0.6", "", {}, "sha512-1mYlei4WmYX7vg/+hN1Ok4MLmC2U6quQBOG4xBfwVIuAzmfWMckdF8N7oNqRNZrsGLF7iuhMvvxt660gf/C5SQ=="],
 
     "html-escaper": ["html-escaper@3.0.3", "", {}, "sha512-RuMffC89BOWQoY0WKGpIhn5gX3iI54O6nRA0yC124NYVtzjmFWBIiFd8M0x+ZdX0P9R4lADg1mgP8C7PxGOWuQ=="],
 
