@@ -5,12 +5,13 @@ import ThemeScript from "../components/theme-script.astro";
 import { GITHUB_URL, SITE_URL, TUI_HOST } from "../lib/site";
 
 const SITE = SITE_URL;
-const DEFAULT_OG_IMAGE = `${SITE}/brand/agentstate-logo.png`;
+// Painted by duyet/art-engine: `npm run sites` there draws it.
+const DEFAULT_OG_IMAGE = `${SITE}/og.png`;
 
 interface Props {
   title?: string;
   description?: string;
-  /** Absolute URL for og:image. Defaults to the AgentState logo PNG. */
+  /** Absolute URL for og:image. Defaults to the AgentState share card. */
   ogImage?: string;
   /** Canonical path (e.g. "/docs"). Defaults to Astro.url.pathname. */
   canonical?: string;
@@ -51,6 +52,8 @@ const navLinks = [
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
